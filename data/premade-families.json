@@ -1,0 +1,658 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18",
+  "source_url": "https://tree.cleartoolhub.com",
+  "recordCount": 65,
+  "records": [
+    {
+      "slug": "goth",
+      "display_name": "The Goth Dynasty",
+      "surname": "Goth",
+      "world": "Willow Creek",
+      "world_slug": "willow-creek",
+      "pack_label": "Base Game",
+      "region_group": "Willow Creek",
+      "member_count": 6
+    },
+    {
+      "slug": "pancakes",
+      "display_name": "The Pancakes Household",
+      "surname": "Pancakes",
+      "world": "Willow Creek",
+      "world_slug": "willow-creek",
+      "pack_label": "Base Game",
+      "region_group": "Willow Creek",
+      "member_count": 3
+    },
+    {
+      "slug": "spencer-kim-lewis",
+      "display_name": "The Spencer-Kim-Lewis Clan",
+      "surname": "Spencer-Kim-Lewis",
+      "world": "Willow Creek",
+      "world_slug": "willow-creek",
+      "pack_label": "Base Game",
+      "region_group": "Willow Creek",
+      "member_count": 5
+    },
+    {
+      "slug": "bff-household",
+      "display_name": "The BFF Household",
+      "surname": "BFF",
+      "world": "Willow Creek",
+      "world_slug": "willow-creek",
+      "pack_label": "Base Game",
+      "region_group": "Willow Creek",
+      "member_count": 3
+    },
+    {
+      "slug": "landgraab",
+      "display_name": "The Landgraab Empire",
+      "surname": "Landgraab",
+      "world": "Oasis Springs",
+      "world_slug": "oasis-springs",
+      "pack_label": "Base Game",
+      "region_group": "Oasis Springs",
+      "member_count": 4
+    },
+    {
+      "slug": "caliente",
+      "display_name": "The Caliente & Lothario House",
+      "surname": "Caliente",
+      "world": "Oasis Springs",
+      "world_slug": "oasis-springs",
+      "pack_label": "Base Game",
+      "region_group": "Oasis Springs",
+      "member_count": 4
+    },
+    {
+      "slug": "roomies",
+      "display_name": "The Roomies Household",
+      "surname": "Roomies",
+      "world": "Oasis Springs",
+      "world_slug": "oasis-springs",
+      "pack_label": "Base Game",
+      "region_group": "Oasis Springs",
+      "member_count": 4
+    },
+    {
+      "slug": "johnny-zest",
+      "display_name": "Johnny Zest (Estranged Landgraab)",
+      "surname": "Zest",
+      "world": "Oasis Springs",
+      "world_slug": "oasis-springs",
+      "pack_label": "Base Game",
+      "region_group": "Oasis Springs",
+      "member_count": 3
+    },
+    {
+      "slug": "villareal",
+      "display_name": "The Villareal Dynasty",
+      "surname": "Villareal",
+      "world": "Windenburg",
+      "world_slug": "windenburg",
+      "pack_label": "Get Together",
+      "region_group": "Windenburg",
+      "member_count": 5
+    },
+    {
+      "slug": "bjergsen",
+      "display_name": "The Bjergsen Family",
+      "surname": "Bjergsen",
+      "world": "Windenburg",
+      "world_slug": "windenburg",
+      "pack_label": "Get Together",
+      "region_group": "Windenburg",
+      "member_count": 4
+    },
+    {
+      "slug": "fyres",
+      "display_name": "The Fyres Household",
+      "surname": "Fyres",
+      "world": "Windenburg",
+      "world_slug": "windenburg",
+      "pack_label": "Get Together",
+      "region_group": "Windenburg",
+      "member_count": 4
+    },
+    {
+      "slug": "munch",
+      "display_name": "The Munch Family",
+      "surname": "Munch",
+      "world": "Windenburg",
+      "world_slug": "windenburg",
+      "pack_label": "Get Together",
+      "region_group": "Windenburg",
+      "member_count": 4
+    },
+    {
+      "slug": "behr",
+      "display_name": "The Behr Sisters",
+      "surname": "Behr",
+      "world": "Windenburg",
+      "world_slug": "windenburg",
+      "pack_label": "Get Together",
+      "region_group": "Windenburg",
+      "member_count": 3
+    },
+    {
+      "slug": "partihaus",
+      "display_name": "The Partihaus Collective",
+      "surname": "Partihaus",
+      "world": "Windenburg",
+      "world_slug": "windenburg",
+      "pack_label": "Get Together",
+      "region_group": "Windenburg",
+      "member_count": 4
+    },
+    {
+      "slug": "bro-household",
+      "display_name": "The Free Spirits / Bro Household",
+      "surname": "Bro",
+      "world": "Windenburg",
+      "world_slug": "windenburg",
+      "pack_label": "Get Together",
+      "region_group": "Windenburg",
+      "member_count": 2
+    },
+    {
+      "slug": "feng",
+      "display_name": "The Feng Power Couple",
+      "surname": "Feng",
+      "world": "San Myshuno",
+      "world_slug": "san-myshuno",
+      "pack_label": "City Living",
+      "region_group": "San Myshuno",
+      "member_count": 2
+    },
+    {
+      "slug": "bheeda",
+      "display_name": "The Bheeda Family",
+      "surname": "Bheeda",
+      "world": "San Myshuno",
+      "world_slug": "san-myshuno",
+      "pack_label": "City Living",
+      "region_group": "San Myshuno",
+      "member_count": 3
+    },
+    {
+      "slug": "rasoya",
+      "display_name": "The Rasoya Family",
+      "surname": "Rasoya",
+      "world": "San Myshuno",
+      "world_slug": "san-myshuno",
+      "pack_label": "City Living",
+      "region_group": "San Myshuno",
+      "member_count": 2
+    },
+    {
+      "slug": "lobo",
+      "display_name": "Diego Lobo (Arts Quarter Icon)",
+      "surname": "Lobo",
+      "world": "San Myshuno",
+      "world_slug": "san-myshuno",
+      "pack_label": "City Living",
+      "region_group": "San Myshuno",
+      "member_count": 1
+    },
+    {
+      "slug": "benali",
+      "display_name": "Salim Benali (Arts Quarter Writer)",
+      "surname": "Benali",
+      "world": "San Myshuno",
+      "world_slug": "san-myshuno",
+      "pack_label": "City Living",
+      "region_group": "San Myshuno",
+      "member_count": 1
+    },
+    {
+      "slug": "vatore",
+      "display_name": "The Vatore Siblings",
+      "surname": "Vatore",
+      "world": "Forgotten Hollow",
+      "world_slug": "forgotten-hollow",
+      "pack_label": "Vampires",
+      "region_group": "Forgotten Hollow & Occult",
+      "member_count": 2
+    },
+    {
+      "slug": "straud",
+      "display_name": "House of Straud",
+      "surname": "Straud",
+      "world": "Forgotten Hollow",
+      "world_slug": "forgotten-hollow",
+      "pack_label": "Vampires",
+      "region_group": "Forgotten Hollow & Occult",
+      "member_count": 2
+    },
+    {
+      "slug": "charm",
+      "display_name": "The Charm Spellcaster Dynasty",
+      "surname": "Charm",
+      "world": "Glimmerbrook",
+      "world_slug": "glimmerbrook",
+      "pack_label": "Realm of Magic",
+      "region_group": "Forgotten Hollow & Occult",
+      "member_count": 4
+    },
+    {
+      "slug": "ember-sages",
+      "display_name": "The Realm Sages (Morgyn Ember)",
+      "surname": "Ember",
+      "world": "Glimmerbrook",
+      "world_slug": "glimmerbrook",
+      "pack_label": "Realm of Magic",
+      "region_group": "Forgotten Hollow & Occult",
+      "member_count": 3
+    },
+    {
+      "slug": "volkov-moonwood",
+      "display_name": "The Volkov Pack Household",
+      "surname": "Volkov",
+      "world": "Moonwood Mill",
+      "world_slug": "moonwood-mill",
+      "pack_label": "Werewolves",
+      "region_group": "Forgotten Hollow & Occult",
+      "member_count": 3
+    },
+    {
+      "slug": "wildfangs",
+      "display_name": "The Wildfangs Pack (Oaklow & Howell)",
+      "surname": "Oaklow",
+      "world": "Moonwood Mill",
+      "world_slug": "moonwood-mill",
+      "pack_label": "Werewolves",
+      "region_group": "Forgotten Hollow & Occult",
+      "member_count": 3
+    },
+    {
+      "slug": "delgato",
+      "display_name": "The Delgato Family",
+      "surname": "Delgato",
+      "world": "Brindleton Bay",
+      "world_slug": "brindleton-bay",
+      "pack_label": "Cats & Dogs",
+      "region_group": "Brindleton Bay & Del Sol Valley",
+      "member_count": 4
+    },
+    {
+      "slug": "lynx",
+      "display_name": "Catarina Lynx Household",
+      "surname": "Lynx",
+      "world": "Brindleton Bay",
+      "world_slug": "brindleton-bay",
+      "pack_label": "Cats & Dogs",
+      "region_group": "Brindleton Bay & Del Sol Valley",
+      "member_count": 1
+    },
+    {
+      "slug": "heckings",
+      "display_name": "The Hecking Household",
+      "surname": "Hecking",
+      "world": "Brindleton Bay",
+      "world_slug": "brindleton-bay",
+      "pack_label": "Cats & Dogs",
+      "region_group": "Brindleton Bay & Del Sol Valley",
+      "member_count": 2
+    },
+    {
+      "slug": "ward",
+      "display_name": "Judith Ward Estate",
+      "surname": "Ward",
+      "world": "Del Sol Valley",
+      "world_slug": "del-sol-valley",
+      "pack_label": "Get Famous",
+      "region_group": "Brindleton Bay & Del Sol Valley",
+      "member_count": 1
+    },
+    {
+      "slug": "bailey-moon",
+      "display_name": "The Bailey-Moon Dynasty",
+      "surname": "Bailey-Moon",
+      "world": "Del Sol Valley",
+      "world_slug": "del-sol-valley",
+      "pack_label": "Get Famous",
+      "region_group": "Brindleton Bay & Del Sol Valley",
+      "member_count": 3
+    },
+    {
+      "slug": "roswell",
+      "display_name": "The Roswell Household",
+      "surname": "Roswell",
+      "world": "StrangerVille",
+      "world_slug": "strangerville",
+      "pack_label": "StrangerVille",
+      "region_group": "StrangerVille, Sulani & Britechester",
+      "member_count": 2
+    },
+    {
+      "slug": "sigworth",
+      "display_name": "The Sigworth Family",
+      "surname": "Sigworth",
+      "world": "StrangerVille",
+      "world_slug": "strangerville",
+      "pack_label": "StrangerVille",
+      "region_group": "StrangerVille, Sulani & Britechester",
+      "member_count": 3
+    },
+    {
+      "slug": "kealoha",
+      "display_name": "The Kealoha Family",
+      "surname": "Kealoha",
+      "world": "Sulani",
+      "world_slug": "sulani",
+      "pack_label": "Island Living",
+      "region_group": "StrangerVille, Sulani & Britechester",
+      "member_count": 4
+    },
+    {
+      "slug": "kahananui",
+      "display_name": "The Kahananui Household",
+      "surname": "Kahananui",
+      "world": "Sulani",
+      "world_slug": "sulani",
+      "pack_label": "Island Living",
+      "region_group": "StrangerVille, Sulani & Britechester",
+      "member_count": 2
+    },
+    {
+      "slug": "pleasant-britechester",
+      "display_name": "The Pleasant Sisters (Britechester)",
+      "surname": "Pleasant",
+      "world": "Britechester",
+      "world_slug": "britechester",
+      "pack_label": "Discover University",
+      "region_group": "StrangerVille, Sulani & Britechester",
+      "member_count": 4
+    },
+    {
+      "slug": "elderberry",
+      "display_name": "The Elderberry Household",
+      "surname": "Elderberry",
+      "world": "Britechester",
+      "world_slug": "britechester",
+      "pack_label": "Discover University",
+      "region_group": "StrangerVille, Sulani & Britechester",
+      "member_count": 4
+    },
+    {
+      "slug": "greenburg",
+      "display_name": "The Greenburg Family",
+      "surname": "Greenburg",
+      "world": "Evergreen Harbor",
+      "world_slug": "evergreen-harbor",
+      "pack_label": "Eco Lifestyle",
+      "region_group": "Evergreen Harbor & Mt. Komorebi",
+      "member_count": 3
+    },
+    {
+      "slug": "tinker",
+      "display_name": "The Tinker Family",
+      "surname": "Tinker",
+      "world": "Evergreen Harbor",
+      "world_slug": "evergreen-harbor",
+      "pack_label": "Eco Lifestyle",
+      "region_group": "Evergreen Harbor & Mt. Komorebi",
+      "member_count": 3
+    },
+    {
+      "slug": "sterling-rico",
+      "display_name": "The Sterling-Rico Household",
+      "surname": "Sterling-Rico",
+      "world": "Evergreen Harbor",
+      "world_slug": "evergreen-harbor",
+      "pack_label": "Eco Lifestyle",
+      "region_group": "Evergreen Harbor & Mt. Komorebi",
+      "member_count": 2
+    },
+    {
+      "slug": "ito",
+      "display_name": "The Ito Alpine Dynasty",
+      "surname": "Ito",
+      "world": "Mt. Komorebi",
+      "world_slug": "mt-komorebi",
+      "pack_label": "Snowy Escape",
+      "region_group": "Evergreen Harbor & Mt. Komorebi",
+      "member_count": 4
+    },
+    {
+      "slug": "akiyama",
+      "display_name": "The Akiyama Family",
+      "surname": "Akiyama",
+      "world": "Mt. Komorebi",
+      "world_slug": "mt-komorebi",
+      "pack_label": "Snowy Escape",
+      "region_group": "Evergreen Harbor & Mt. Komorebi",
+      "member_count": 4
+    },
+    {
+      "slug": "watson",
+      "display_name": "The Watson Estate",
+      "surname": "Watson",
+      "world": "Henford-on-Bagley",
+      "world_slug": "henford-on-bagley",
+      "pack_label": "Cottage Living",
+      "region_group": "Henford-on-Bagley & Tartosa",
+      "member_count": 5
+    },
+    {
+      "slug": "scott-finchwick",
+      "display_name": "The Scott Pub Keepers",
+      "surname": "Scott",
+      "world": "Henford-on-Bagley",
+      "world_slug": "henford-on-bagley",
+      "pack_label": "Cottage Living",
+      "region_group": "Henford-on-Bagley & Tartosa",
+      "member_count": 2
+    },
+    {
+      "slug": "chopra",
+      "display_name": "The Chopra Family",
+      "surname": "Chopra",
+      "world": "Henford-on-Bagley",
+      "world_slug": "henford-on-bagley",
+      "pack_label": "Cottage Living",
+      "region_group": "Henford-on-Bagley & Tartosa",
+      "member_count": 2
+    },
+    {
+      "slug": "laurent",
+      "display_name": "The Laurent Villa Dynasty",
+      "surname": "Laurent",
+      "world": "Tartosa",
+      "world_slug": "tartosa",
+      "pack_label": "My Wedding Stories",
+      "region_group": "Henford-on-Bagley & Tartosa",
+      "member_count": 5
+    },
+    {
+      "slug": "markov",
+      "display_name": "The Markovic Family",
+      "surname": "Markovic",
+      "world": "Tartosa",
+      "world_slug": "tartosa",
+      "pack_label": "My Wedding Stories",
+      "region_group": "Henford-on-Bagley & Tartosa",
+      "member_count": 3
+    },
+    {
+      "slug": "prescott",
+      "display_name": "The Prescott Family",
+      "surname": "Prescott",
+      "world": "Copperdale",
+      "world_slug": "copperdale",
+      "pack_label": "High School Years",
+      "region_group": "Copperdale, San Sequoia, Chestnut Ridge & Tomarang",
+      "member_count": 4
+    },
+    {
+      "slug": "price-copperdale",
+      "display_name": "The Price Household",
+      "surname": "Price",
+      "world": "Copperdale",
+      "world_slug": "copperdale",
+      "pack_label": "High School Years",
+      "region_group": "Copperdale, San Sequoia, Chestnut Ridge & Tomarang",
+      "member_count": 5
+    },
+    {
+      "slug": "michaelson",
+      "display_name": "The Michaelson Family",
+      "surname": "Michaelson",
+      "world": "San Sequoia",
+      "world_slug": "san-sequoia",
+      "pack_label": "Growing Together",
+      "region_group": "Copperdale, San Sequoia, Chestnut Ridge & Tomarang",
+      "member_count": 4
+    },
+    {
+      "slug": "robles",
+      "display_name": "The Robles Family",
+      "surname": "Robles",
+      "world": "San Sequoia",
+      "world_slug": "san-sequoia",
+      "pack_label": "Growing Together",
+      "region_group": "Copperdale, San Sequoia, Chestnut Ridge & Tomarang",
+      "member_count": 6
+    },
+    {
+      "slug": "grove",
+      "display_name": "The Grove Ranch Dynasty",
+      "surname": "Grove",
+      "world": "Chestnut Ridge",
+      "world_slug": "chestnut-ridge",
+      "pack_label": "Horse Ranch",
+      "region_group": "Copperdale, San Sequoia, Chestnut Ridge & Tomarang",
+      "member_count": 5
+    },
+    {
+      "slug": "bun-ma",
+      "display_name": "The Bun Ma Family",
+      "surname": "Bun Ma",
+      "world": "Tomarang",
+      "world_slug": "tomarang",
+      "pack_label": "For Rent",
+      "region_group": "Copperdale, San Sequoia, Chestnut Ridge & Tomarang",
+      "member_count": 4
+    },
+    {
+      "slug": "specter-ravenwood",
+      "display_name": "The Specter Dynasty (Ravenwood)",
+      "surname": "Specter",
+      "world": "Ravenwood",
+      "world_slug": "ravenwood",
+      "pack_label": "Life & Death",
+      "region_group": "Ravenwood & Nordhaven",
+      "member_count": 3
+    },
+    {
+      "slug": "aether",
+      "display_name": "The Aether Chateau Household",
+      "surname": "Aether",
+      "world": "Ravenwood",
+      "world_slug": "ravenwood",
+      "pack_label": "Life & Death",
+      "region_group": "Ravenwood & Nordhaven",
+      "member_count": 3
+    },
+    {
+      "slug": "gomes-ravenwood",
+      "display_name": "The Gomes & Izadi-Gomes Clan",
+      "surname": "Gomes",
+      "world": "Ravenwood",
+      "world_slug": "ravenwood",
+      "pack_label": "Life & Death",
+      "region_group": "Ravenwood & Nordhaven",
+      "member_count": 5
+    },
+    {
+      "slug": "loden",
+      "display_name": "The Loden Dynasty (Nordhaven)",
+      "surname": "Loden",
+      "world": "Nordhaven",
+      "world_slug": "nordhaven",
+      "pack_label": "Businesses & Hobbies",
+      "region_group": "Ravenwood & Nordhaven",
+      "member_count": 5
+    },
+    {
+      "slug": "sarpong",
+      "display_name": "The Sarpong Studio",
+      "surname": "Sarpong",
+      "world": "Nordhaven",
+      "world_slug": "nordhaven",
+      "pack_label": "Businesses & Hobbies",
+      "region_group": "Ravenwood & Nordhaven",
+      "member_count": 2
+    },
+    {
+      "slug": "koopman",
+      "display_name": "The Koopman Household",
+      "surname": "Koopman",
+      "world": "Nordhaven",
+      "world_slug": "nordhaven",
+      "pack_label": "Businesses & Hobbies",
+      "region_group": "Ravenwood & Nordhaven",
+      "member_count": 2
+    },
+    {
+      "slug": "hoffman",
+      "display_name": "The Hoffman Household",
+      "surname": "Hoffman",
+      "world": "Nordhaven",
+      "world_slug": "nordhaven",
+      "pack_label": "Businesses & Hobbies",
+      "region_group": "Ravenwood & Nordhaven",
+      "member_count": 2
+    },
+    {
+      "slug": "summerdream-innisgreen",
+      "display_name": "The Summerdream Fae Court (Innisgreen)",
+      "surname": "Summerdream",
+      "world": "Innisgreen",
+      "world_slug": "innisgreen",
+      "pack_label": "Enchanted by Nature",
+      "region_group": "Innisgreen, Gibbi Point & Ondarion (2025-2026)",
+      "member_count": 3
+    },
+    {
+      "slug": "perry-gibbi-point",
+      "display_name": "The Perry Household (Gibbi Point)",
+      "surname": "Perry",
+      "world": "Gibbi Point",
+      "world_slug": "gibbi-point",
+      "pack_label": "Adventure Awaits",
+      "region_group": "Innisgreen, Gibbi Point & Ondarion (2025-2026)",
+      "member_count": 3
+    },
+    {
+      "slug": "darong-ondarion",
+      "display_name": "House of Darong (Ondarion)",
+      "surname": "Darong",
+      "world": "Ondarion",
+      "world_slug": "ondarion",
+      "pack_label": "Royalty & Legacy",
+      "region_group": "Innisgreen, Gibbi Point & Ondarion (2025-2026)",
+      "member_count": 4
+    },
+    {
+      "slug": "thebe-ondarion",
+      "display_name": "House of Thebe (Ondarion)",
+      "surname": "Thebe",
+      "world": "Ondarion",
+      "world_slug": "ondarion",
+      "pack_label": "Royalty & Legacy",
+      "region_group": "Innisgreen, Gibbi Point & Ondarion (2025-2026)",
+      "member_count": 4
+    },
+    {
+      "slug": "capp-monty-ondarion",
+      "display_name": "Houses of Capp & Monty (Ondarion)",
+      "surname": "Capp-Monty",
+      "world": "Ondarion",
+      "world_slug": "ondarion",
+      "pack_label": "Royalty & Legacy",
+      "region_group": "Innisgreen, Gibbi Point & Ondarion (2025-2026)",
+      "member_count": 6
+    }
+  ]
+}

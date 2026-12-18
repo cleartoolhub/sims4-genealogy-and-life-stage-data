@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18",
+  "source_url": "https://tree.cleartoolhub.com",
+  "recordCount": 45,
+  "records": [
+    {
+      "slug": "not-so-berry",
+      "title": "Not So Berry Legacy Challenge",
+      "category": "core-viral",
+      "difficulty": "Moderate",
+      "generation_count": 10,
+      "estimated_playtime": "80-140 hours",
+      "pack_tags": "Base Game|Get to Work|City Living|Parenthood"
+    },
+    {
+      "slug": "not-so-berry-2",
+      "title": "Not So Berry 2 Legacy Challenge",
+      "category": "core-viral",
+      "difficulty": "Moderate",
+      "generation_count": 10,
+      "estimated_playtime": "80-130 hours",
+      "pack_tags": "Cottage Living|Eco Lifestyle|Snowy Escape|Discover University"
+    },
+    {
+      "slug": "extended-not-so-berry",
+      "title": "Extended Not So Berry (15-20 Gen Saga)",
+      "category": "core-viral",
+      "difficulty": "Challenging",
+      "generation_count": 15,
+      "estimated_playtime": "150+ hours",
+      "pack_tags": "All Major Expansions|Life & Death|Royalty & Legacy"
+    },
+    {
+      "slug": "very-veggie",
+      "title": "Very Veggie Legacy Challenge",
+      "category": "core-viral",
+      "difficulty": "Moderate",
+      "generation_count": 10,
+      "estimated_playtime": "70-120 hours",
+      "pack_tags": "Businesses & Hobbies|Cottage Living|Life & Death|Horse Ranch"
+    },
+    {
+      "slug": "100-baby",
+      "title": "100 Baby Challenge",
+      "category": "core-viral",
+      "difficulty": "Hardcore",
+      "generation_count": 3,
+      "estimated_playtime": "120-200 hours",
+      "pack_tags": "Base Game|Parenthood|Growing Together"
+    },
+    {
+      "slug": "pinstar-legacy",
+      "title": "Pinstar Classic 10-Generation Legacy Challenge",
+      "category": "core-viral",
+      "difficulty": "Moderate",
+      "generation_count": 10,
+      "estimated_playtime": "90-150 hours",
+      "pack_tags": "Base Game|All Packs Optional"
+    },
+    {
+      "slug": "ultimate-decades-1300",
+      "title": "Ultimate Decades Challenge (1300-2020s)",
+      "category": "core-viral",
+      "difficulty": "Hardcore",
+      "generation_count": 25,
+      "estimated_playtime": "250+ hours",
+      "pack_tags": "Cottage Living|Horse Ranch|Life & Death|Royalty & Legacy"
+    },
+    {
+      "slug": "decades-1890",
+      "title": "Classic Decades Challenge (1890s-2020s)",
+      "category": "core-viral",
+      "difficulty": "Moderate",
+      "generation_count": 14,
+      "estimated_playtime": "80-130 hours",
+      "pack_tags": "Base Game|Cottage Living|Seasons|Discover University"
+    },
+    {
+      "slug": "rotational-forever-save",
+      "title": "Rotational Forever Save Chronicle",
+      "category": "core-viral",
+      "difficulty": "Moderate",
+      "generation_count": 10,
+      "estimated_playtime": "Ongoing Sandbox",
+      "pack_tags": "All Worlds|Seasons|Neighborhood Stories"
+    },
+    {
+      "slug": "alphabetacy",
+      "title": "Alphabetacy (26-Generation A-to-Z Legacy)",
+      "category": "core-viral",
+      "difficulty": "Hardcore",
+      "generation_count": 26,
+      "estimated_playtime": "250+ hours",
+      "pack_tags": "Base Game|All Packs Optional"
+    },
+    {
+      "slug": "black-widow",
+      "title": "Black Widow Challenge",
+      "category": "themed-narrative",
+      "difficulty": "Moderate",
+      "generation_count": 1,
+      "estimated_playtime": "15-30 hours",
+      "pack_tags": "Base Game|Life & Death|Lovestruck"
+    },
+    {
+      "slug": "disney-princess",
+      "title": "Disney Princess Legacy Challenge",
+      "category": "themed-narrative",
+      "difficulty": "Moderate",
+      "generation_count": 10,
+      "estimated_playtime": "85-135 hours",
+      "pack_tags": "Cottage Living|Island Living|Royalty & Legacy|Seasons"
+    },
+    {
+      "slug": "zodiac-legacy",
+      "title": "Zodiac 12-Generation Legacy Challenge",
+      "category": "themed-narrative",
+      "difficulty": "Moderate",
+      "generation_count": 12,
+      "estimated_playtime": "100-160 hours",
+      "pack_tags": "Base Game|Seasons|Realm of Magic|Lovestruck"
+    },
+    {
+      "slug": "whimsy-stories",
+      "title": "Whimsy Stories Legacy Challenge",
+      "category": "themed-narrative",
+      "difficulty": "Casual",
+      "generation_count": 10,
+      "estimated_playtime": "70-110 hours",
+      "pack_tags": "Cottage Living|High School Years|Growing Together|Seasons"
+    },
+    {
+      "slug": "nightmare-legacy",
+      "title": "Nightmare Legacy Challenge (Short Lifespan)",
+      "category": "themed-narrative",
+      "difficulty": "Hardcore",
+      "generation_count": 10,
+      "estimated_playtime": "30-50 hours",
+      "pack_tags": "Base Game|Parenthood|Life & Death"
+    },
+    {
+      "slug": "lepacy",
+      "title": "LEPacy (Expansion Pack Per Generation Challenge)",
+      "category": "themed-narrative",
+      "difficulty": "Moderate",
+      "generation_count": 10,
+      "estimated_playtime": "100-180 hours",
+      "pack_tags": "Chronological Expansion Packs"
+    },
+    {
+      "slug": "pack-legacy",
+      "title": "Pack Legacy Challenge (Custom Pack Order)",
+      "category": "themed-narrative",
+      "difficulty": "Casual",
+      "generation_count": 10,
+      "estimated_playtime": "80-140 hours",
+      "pack_tags": "Flexible Owned Packs"
+    },
+    {
+      "slug": "occult-legacy",
+      "title": "Occult Bloodline Legacy Challenge",
+      "category": "themed-narrative",
+      "difficulty": "Moderate",
+      "generation_count": 8,
+      "estimated_playtime": "70-120 hours",
+      "pack_tags": "Vampires|Realm of Magic|Werewolves|Island Living|Life & Death|Enchanted by Nature"
+    },
+    {
+      "slug": "royal-kingdom",
+      "title": "Royal Kingdom Legacy Challenge",
+      "category": "themed-narrative",
+      "difficulty": "Challenging",
+      "generation_count": 6,
+      "estimated_playtime": "80-130 hours",
+      "pack_tags": "Get Together|Cottage Living|Royalty & Legacy"
+    },
+    {
+      "slug": "royalty-and-legacy-dynasty",
+      "title": "Royalty & Legacy (Ondarion 2026) Dynasty Challenge",
+      "category": "themed-narrative",
+      "difficulty": "Moderate",
+      "generation_count": 8,
+      "estimated_playtime": "70-120 hours",
+      "pack_tags": "Royalty & Legacy (EP21)|Patch 1.121+"
+    },
+    {
+      "slug": "rags-to-riches",
+      "title": "Rags to Riches Multi-Gen Empire Challenge",
+      "category": "survival-macro",
+      "difficulty": "Moderate",
+      "generation_count": 5,
+      "estimated_playtime": "40-70 hours",
+      "pack_tags": "Base Game|Businesses & Hobbies|Seasons"
+    },
+    {
+      "slug": "runaway-teen",
+      "title": "Runaway Teen Legacy Challenge",
+      "category": "survival-macro",
+      "difficulty": "Challenging",
+      "generation_count": 3,
+      "estimated_playtime": "25-45 hours",
+      "pack_tags": "Base Game|High School Years|Seasons"
+    },
+    {
+      "slug": "asylum",
+      "title": "Asylum Challenge (Eight-Character Household)",
+      "category": "survival-macro",
+      "difficulty": "Challenging",
+      "generation_count": 1,
+      "estimated_playtime": "15-25 hours",
+      "pack_tags": "Base Game"
+    },
+    {
+      "slug": "build-a-city",
+      "title": "Build-a-City Challenge (BACC)",
+      "category": "survival-macro",
+      "difficulty": "Hardcore",
+      "generation_count": 10,
+      "estimated_playtime": "180+ hours",
+      "pack_tags": "Newcrest / Blank World|Get to Work|Businesses & Hobbies"
+    },
+    {
+      "slug": "apocalypse",
+      "title": "Apocalypse Legacy Challenge",
+      "category": "survival-macro",
+      "difficulty": "Hardcore",
+      "generation_count": 10,
+      "estimated_playtime": "130-200 hours",
+      "pack_tags": "Base Game|Eco Lifestyle|StrangerVille"
+    },
+    {
+      "slug": "off-the-grid-homestead",
+      "title": "Off-the-Grid Homestead Legacy",
+      "category": "survival-macro",
+      "difficulty": "Moderate",
+      "generation_count": 5,
+      "estimated_playtime": "50-85 hours",
+      "pack_tags": "Eco Lifestyle|Cottage Living|Horse Ranch|Seasons"
+    },
+    {
+      "slug": "diff-in-the-family-tree",
+      "title": "Differences in the Family Tree Challenge",
+      "category": "survival-macro",
+      "difficulty": "Moderate",
+      "generation_count": 10,
+      "estimated_playtime": "85-130 hours",
+      "pack_tags": "Base Game|All Packs Compatible"
+    },
+    {
+      "slug": "random-legacy",
+      "title": "Random Legacy Challenge",
+      "category": "survival-macro",
+      "difficulty": "Moderate",
+      "generation_count": 10,
+      "estimated_playtime": "80-130 hours",
+      "pack_tags": "Base Game|All Packs Optional"
+    },
+    {
+      "slug": "immortal-dynasty",
+      "title": "Immortal Dynasty Challenge",
+      "category": "survival-macro",
+      "difficulty": "Hardcore",
+      "generation_count": 8,
+      "estimated_playtime": "110-170 hours",
+      "pack_tags": "Base Game|Get Famous|Life & Death"
+    },
+    {
+      "slug": "seven-toddlers",
+      "title": "Seven Toddlers Challenge",
+      "category": "survival-macro",
+      "difficulty": "Challenging",
+      "generation_count": 2,
+      "estimated_playtime": "10-20 hours",
+      "pack_tags": "Base Game|Parenthood|Growing Together"
+    },
+    {
+      "slug": "pastel-rainbowcy",
+      "title": "Pastel Rainbowcy Legacy Challenge",
+      "category": "pack-occult",
+      "difficulty": "Casual",
+      "generation_count": 10,
+      "estimated_playtime": "75-120 hours",
+      "pack_tags": "Base Game|Seasons|Cottage Living"
+    },
+    {
+      "slug": "elements-legacy",
+      "title": "Four Elements Legacy Challenge",
+      "category": "pack-occult",
+      "difficulty": "Moderate",
+      "generation_count": 8,
+      "estimated_playtime": "60-95 hours",
+      "pack_tags": "Island Living|Cottage Living|Seasons|Enchanted by Nature"
+    },
+    {
+      "slug": "seven-deadly-sins",
+      "title": "Seven Deadly Sins Legacy Challenge",
+      "category": "pack-occult",
+      "difficulty": "Moderate",
+      "generation_count": 7,
+      "estimated_playtime": "55-90 hours",
+      "pack_tags": "Base Game|Get Famous|Lovestruck"
+    },
+    {
+      "slug": "greek-mythology",
+      "title": "Greek Mythology Legacy Challenge",
+      "category": "pack-occult",
+      "difficulty": "Moderate",
+      "generation_count": 12,
+      "estimated_playtime": "95-150 hours",
+      "pack_tags": "Tartosa|Royalty & Legacy|Realm of Magic|Island Living"
+    },
+    {
+      "slug": "medieval-monarchy",
+      "title": "Medieval Monarchy & Noble Houses Challenge",
+      "category": "pack-occult",
+      "difficulty": "Challenging",
+      "generation_count": 8,
+      "estimated_playtime": "90-140 hours",
+      "pack_tags": "Cottage Living|Horse Ranch|Castle Estate Kit|Royalty & Legacy"
+    },
+    {
+      "slug": "tiny-living-generations",
+      "title": "Tiny Living Multi-Generation Challenge",
+      "category": "pack-occult",
+      "difficulty": "Moderate",
+      "generation_count": 5,
+      "estimated_playtime": "40-65 hours",
+      "pack_tags": "Tiny Living|Eco Lifestyle|For Rent"
+    },
+    {
+      "slug": "ranch-horse-bloodline",
+      "title": "Chestnut Ridge Ranch & Horse Bloodline Legacy",
+      "category": "pack-occult",
+      "difficulty": "Moderate",
+      "generation_count": 5,
+      "estimated_playtime": "55-85 hours",
+      "pack_tags": "Horse Ranch|Cottage Living|Seasons"
+    },
+    {
+      "slug": "spellcaster-bloodline",
+      "title": "Ancient Spellcaster Bloodline Challenge",
+      "category": "pack-occult",
+      "difficulty": "Moderate",
+      "generation_count": 5,
+      "estimated_playtime": "50-80 hours",
+      "pack_tags": "Realm of Magic|Life & Death|Enchanted by Nature"
+    },
+    {
+      "slug": "vampire-coven-lineage",
+      "title": "Vampire Coven Lineage Challenge",
+      "category": "pack-occult",
+      "difficulty": "Moderate",
+      "generation_count": 5,
+      "estimated_playtime": "55-90 hours",
+      "pack_tags": "Vampires|Life & Death|Royalty & Legacy"
+    },
+    {
+      "slug": "werewolf-pack-dynasty",
+      "title": "Moonwood Mill Werewolf Pack Dynasty",
+      "category": "pack-occult",
+      "difficulty": "Moderate",
+      "generation_count": 5,
+      "estimated_playtime": "45-75 hours",
+      "pack_tags": "Werewolves|Seasons|Outdoor Retreat"
+    },
+    {
+      "slug": "university-honors-legacy",
+      "title": "Britechester University Honors Legacy",
+      "category": "pack-occult",
+      "difficulty": "Moderate",
+      "generation_count": 5,
+      "estimated_playtime": "55-85 hours",
+      "pack_tags": "Discover University|High School Years|Growing Together"
+    },
+    {
+      "slug": "celebrity-heirloom",
+      "title": "Del Sol Valley Celebrity Heirloom Legacy",
+      "category": "pack-occult",
+      "difficulty": "Moderate",
+      "generation_count": 5,
+      "estimated_playtime": "50-80 hours",
+      "pack_tags": "Get Famous|City Living|Businesses & Hobbies"
+    },
+    {
+      "slug": "cottage-farmstead-legacy",
+      "title": "Henford-on-Bagley Cottage Farmstead Legacy",
+      "category": "pack-occult",
+      "difficulty": "Casual",
+      "generation_count": 5,
+      "estimated_playtime": "50-85 hours",
+      "pack_tags": "Cottage Living|Seasons|Enchanted by Nature"
+    },
+    {
+      "slug": "rental-landlord-empire",
+      "title": "Tomarang Residential Rental Empire Legacy",
+      "category": "pack-occult",
+      "difficulty": "Moderate",
+      "generation_count": 5,
+      "estimated_playtime": "50-85 hours",
+      "pack_tags": "For Rent|Businesses & Hobbies|City Living"
+    },
+    {
+      "slug": "super-sim-bloodline",
+      "title": "Super Sim Bloodline Challenge",
+      "category": "pack-occult",
+      "difficulty": "Hardcore",
+      "generation_count": 3,
+      "estimated_playtime": "150+ hours",
+      "pack_tags": "All Owned Packs"
+    }
+  ]
+}

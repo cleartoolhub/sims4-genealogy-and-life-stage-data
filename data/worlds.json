@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18",
+  "source_url": "https://tree.cleartoolhub.com",
+  "recordCount": 27,
+  "records": [
+    {
+      "slug": "willow-creek",
+      "name": "Willow Creek",
+      "pack_code": "BASE",
+      "pack_label": "Base Game",
+      "release_year": 2014
+    },
+    {
+      "slug": "oasis-springs",
+      "name": "Oasis Springs",
+      "pack_code": "BASE",
+      "pack_label": "Base Game",
+      "release_year": 2014
+    },
+    {
+      "slug": "newcrest",
+      "name": "Newcrest",
+      "pack_code": "BASE",
+      "pack_label": "Base Game",
+      "release_year": 2015
+    },
+    {
+      "slug": "windenburg",
+      "name": "Windenburg",
+      "pack_code": "EP02",
+      "pack_label": "Get Together",
+      "release_year": 2015
+    },
+    {
+      "slug": "san-myshuno",
+      "name": "San Myshuno",
+      "pack_code": "EP03",
+      "pack_label": "City Living",
+      "release_year": 2016
+    },
+    {
+      "slug": "forgotten-hollow",
+      "name": "Forgotten Hollow",
+      "pack_code": "GP04",
+      "pack_label": "Vampires",
+      "release_year": 2017
+    },
+    {
+      "slug": "brindleton-bay",
+      "name": "Brindleton Bay",
+      "pack_code": "EP04",
+      "pack_label": "Cats & Dogs",
+      "release_year": 2017
+    },
+    {
+      "slug": "del-sol-valley",
+      "name": "Del Sol Valley",
+      "pack_code": "EP06",
+      "pack_label": "Get Famous",
+      "release_year": 2018
+    },
+    {
+      "slug": "strangerville",
+      "name": "StrangerVille",
+      "pack_code": "GP07",
+      "pack_label": "StrangerVille",
+      "release_year": 2019
+    },
+    {
+      "slug": "sulani",
+      "name": "Sulani",
+      "pack_code": "EP07",
+      "pack_label": "Island Living",
+      "release_year": 2019
+    },
+    {
+      "slug": "glimmerbrook",
+      "name": "Glimmerbrook",
+      "pack_code": "GP08",
+      "pack_label": "Realm of Magic",
+      "release_year": 2019
+    },
+    {
+      "slug": "britechester",
+      "name": "Britechester",
+      "pack_code": "EP08",
+      "pack_label": "Discover University",
+      "release_year": 2019
+    },
+    {
+      "slug": "evergreen-harbor",
+      "name": "Evergreen Harbor",
+      "pack_code": "EP09",
+      "pack_label": "Eco Lifestyle",
+      "release_year": 2020
+    },
+    {
+      "slug": "mt-komorebi",
+      "name": "Mt. Komorebi",
+      "pack_code": "EP10",
+      "pack_label": "Snowy Escape",
+      "release_year": 2020
+    },
+    {
+      "slug": "henford-on-bagley",
+      "name": "Henford-on-Bagley",
+      "pack_code": "EP11",
+      "pack_label": "Cottage Living",
+      "release_year": 2021
+    },
+    {
+      "slug": "tartosa",
+      "name": "Tartosa",
+      "pack_code": "GP11",
+      "pack_label": "My Wedding Stories",
+      "release_year": 2022
+    },
+    {
+      "slug": "moonwood-mill",
+      "name": "Moonwood Mill",
+      "pack_code": "GP12",
+      "pack_label": "Werewolves",
+      "release_year": 2022
+    },
+    {
+      "slug": "copperdale",
+      "name": "Copperdale",
+      "pack_code": "EP12",
+      "pack_label": "High School Years",
+      "release_year": 2022
+    },
+    {
+      "slug": "san-sequoia",
+      "name": "San Sequoia",
+      "pack_code": "EP13",
+      "pack_label": "Growing Together",
+      "release_year": 2023
+    },
+    {
+      "slug": "chestnut-ridge",
+      "name": "Chestnut Ridge",
+      "pack_code": "EP14",
+      "pack_label": "Horse Ranch",
+      "release_year": 2023
+    },
+    {
+      "slug": "tomarang",
+      "name": "Tomarang",
+      "pack_code": "EP15",
+      "pack_label": "For Rent",
+      "release_year": 2023
+    },
+    {
+      "slug": "ciudad-enamorada",
+      "name": "Ciudad Enamorada",
+      "pack_code": "EP16",
+      "pack_label": "Lovestruck",
+      "release_year": 2024
+    },
+    {
+      "slug": "ravenwood",
+      "name": "Ravenwood",
+      "pack_code": "EP17",
+      "pack_label": "Life & Death",
+      "release_year": 2024
+    },
+    {
+      "slug": "nordhaven",
+      "name": "Nordhaven",
+      "pack_code": "EP18",
+      "pack_label": "Businesses & Hobbies",
+      "release_year": 2025
+    },
+    {
+      "slug": "innisgreen",
+      "name": "Innisgreen",
+      "pack_code": "EP19",
+      "pack_label": "Enchanted by Nature",
+      "release_year": 2025
+    },
+    {
+      "slug": "gibbi-point",
+      "name": "Gibbi Point",
+      "pack_code": "EP20",
+      "pack_label": "Adventure Awaits",
+      "release_year": 2025
+    },
+    {
+      "slug": "ondarion",
+      "name": "Ondarion",
+      "pack_code": "EP21",
+      "pack_label": "Royalty & Legacy",
+      "release_year": 2026
+    }
+  ]
+}

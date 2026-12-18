@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18",
+  "source_url": "https://tree.cleartoolhub.com",
+  "recordCount": 47,
+  "records": [
+    {
+      "id": "bodybuilder",
+      "label": "Bodybuilder",
+      "category": "athletic",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "painter_extraordinaire",
+      "label": "Painter Extraordinaire",
+      "category": "creativity",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "bestselling_author",
+      "label": "Bestselling Author",
+      "category": "creativity",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "musical_genius",
+      "label": "Musical Genius",
+      "category": "creativity",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "public_enemy",
+      "label": "Public Enemy",
+      "category": "deviance",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "chief_of_mischief",
+      "label": "Chief of Mischief",
+      "category": "deviance",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "big_happy_family",
+      "label": "Big Happy Family",
+      "category": "family",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "successful_lineage",
+      "label": "Successful Lineage",
+      "category": "family",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "super_parent",
+      "label": "Super Parent",
+      "category": "family",
+      "pack_code": "GP05"
+    },
+    {
+      "id": "vampire_family",
+      "label": "Vampire Family",
+      "category": "family",
+      "pack_code": "GP04"
+    },
+    {
+      "id": "master_chef",
+      "label": "Master Chef",
+      "category": "food",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "master_mixologist",
+      "label": "Master Mixologist",
+      "category": "food",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "fabulously_wealthy",
+      "label": "Fabulously Wealthy",
+      "category": "fortune",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "mansion_baron",
+      "label": "Mansion Baron",
+      "category": "fortune",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "renaissance_scholar",
+      "label": "Renaissance Polymath",
+      "category": "knowledge",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "nerd_brain",
+      "label": "Nerd Brain",
+      "category": "knowledge",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "computer_whiz",
+      "label": "Computer Whiz",
+      "category": "knowledge",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "spellcraft_sorcery",
+      "label": "Spellcraft & Sorcery",
+      "category": "knowledge",
+      "pack_code": "GP08"
+    },
+    {
+      "id": "academic",
+      "label": "Academic",
+      "category": "knowledge",
+      "pack_code": "EP08"
+    },
+    {
+      "id": "city_native",
+      "label": "City Native",
+      "category": "location",
+      "pack_code": "EP03"
+    },
+    {
+      "id": "strangerville_mystery",
+      "label": "StrangerVille Mystery",
+      "category": "location",
+      "pack_code": "GP07"
+    },
+    {
+      "id": "beach_life",
+      "label": "Beach Life",
+      "category": "location",
+      "pack_code": "EP07"
+    },
+    {
+      "id": "mt_komorebi_sightseer",
+      "label": "Mt. Komorebi Sightseer",
+      "category": "location",
+      "pack_code": "EP10"
+    },
+    {
+      "id": "tomarang_fountain",
+      "label": "Fountain of Tomarang Knowledge",
+      "category": "location",
+      "pack_code": "EP15"
+    },
+    {
+      "id": "serial_romantic",
+      "label": "Serial Romantic",
+      "category": "love",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "soulmate",
+      "label": "Soulmate",
+      "category": "love",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "romantic_explorer",
+      "label": "Romantic Explorer",
+      "category": "love",
+      "pack_code": "EP16"
+    },
+    {
+      "id": "freelance_botanist",
+      "label": "Freelance Botanist",
+      "category": "nature",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "the_curator",
+      "label": "The Curator",
+      "category": "nature",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "angling_ace",
+      "label": "Angling Ace",
+      "category": "nature",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "country_caretaker",
+      "label": "Country Caretaker",
+      "category": "nature",
+      "pack_code": "EP11"
+    },
+    {
+      "id": "championship_rider",
+      "label": "Championship Rider",
+      "category": "nature",
+      "pack_code": "EP14"
+    },
+    {
+      "id": "joke_star",
+      "label": "Joke Star",
+      "category": "popularity",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "party_animal_asp",
+      "label": "Party Animal",
+      "category": "popularity",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "friend_of_the_world",
+      "label": "Friend of the World",
+      "category": "popularity",
+      "pack_code": "BASE"
+    },
+    {
+      "id": "leader_of_the_pack",
+      "label": "Leader of the Pack",
+      "category": "popularity",
+      "pack_code": "EP02"
+    },
+    {
+      "id": "world_famous_celebrity",
+      "label": "World-Famous Celebrity",
+      "category": "popularity",
+      "pack_code": "EP06"
+    },
+    {
+      "id": "master_actor",
+      "label": "Master Actor",
+      "category": "creativity",
+      "pack_code": "EP06"
+    },
+    {
+      "id": "eco_innovator",
+      "label": "Eco Innovator",
+      "category": "nature",
+      "pack_code": "EP09"
+    },
+    {
+      "id": "ghost_historian",
+      "label": "Ghost Historian",
+      "category": "knowledge",
+      "pack_code": "EP17"
+    },
+    {
+      "id": "master_mentor",
+      "label": "Master Mentor",
+      "category": "popularity",
+      "pack_code": "EP18"
+    },
+    {
+      "id": "esteemed_entrepreneur",
+      "label": "Esteemed Entrepreneur",
+      "category": "fortune",
+      "pack_code": "EP18"
+    },
+    {
+      "id": "nature_nomad",
+      "label": "Nature Nomad",
+      "category": "nature",
+      "pack_code": "EP19"
+    },
+    {
+      "id": "fairy_stories",
+      "label": "Fairy Stories",
+      "category": "occult",
+      "pack_code": "EP19"
+    },
+    {
+      "id": "thrill_seeker",
+      "label": "Outdoor Adventurer",
+      "category": "athletic",
+      "pack_code": "EP20"
+    },
+    {
+      "id": "sovereign_legacy",
+      "label": "Sovereign Dynasty",
+      "category": "dynasty",
+      "pack_code": "EP21"
+    },
+    {
+      "id": "court_intrigue",
+      "label": "Court Strategist",
+      "category": "dynasty",
+      "pack_code": "EP21"
+    }
+  ]
+}

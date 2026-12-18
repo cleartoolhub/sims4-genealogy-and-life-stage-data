@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18",
+  "source_url": "https://tree.cleartoolhub.com",
+  "recordCount": 35,
+  "records": [
+    {
+      "id": "old_age",
+      "label": "Old Age",
+      "category": "natural",
+      "pack_code": "BASE",
+      "numeric_ids": "1"
+    },
+    {
+      "id": "fire",
+      "label": "Fire",
+      "category": "hazard",
+      "pack_code": "BASE",
+      "numeric_ids": "2"
+    },
+    {
+      "id": "electrocution",
+      "label": "Electrocution",
+      "category": "hazard",
+      "pack_code": "BASE",
+      "numeric_ids": "3"
+    },
+    {
+      "id": "drowning",
+      "label": "Drowning",
+      "category": "hazard",
+      "pack_code": "BASE",
+      "numeric_ids": "4"
+    },
+    {
+      "id": "starvation",
+      "label": "Starvation",
+      "category": "needs",
+      "pack_code": "BASE",
+      "numeric_ids": "5"
+    },
+    {
+      "id": "cowplant",
+      "label": "Eaten by Cowplant",
+      "category": "botanical",
+      "pack_code": "BASE",
+      "numeric_ids": "6"
+    },
+    {
+      "id": "cardiac_explosion",
+      "label": "Cardiac Explosion (Anger)",
+      "category": "emotional",
+      "pack_code": "BASE",
+      "numeric_ids": "7"
+    },
+    {
+      "id": "hysteria",
+      "label": "Laughter / Hysteria",
+      "category": "emotional",
+      "pack_code": "BASE",
+      "numeric_ids": "8"
+    },
+    {
+      "id": "mortification",
+      "label": "Embarrassment / Mortification",
+      "category": "emotional",
+      "pack_code": "BASE",
+      "numeric_ids": "9"
+    },
+    {
+      "id": "overexertion",
+      "label": "Overexertion",
+      "category": "elder",
+      "pack_code": "BASE",
+      "numeric_ids": "10"
+    },
+    {
+      "id": "meteorite",
+      "label": "Meteorite Strike",
+      "category": "hazard",
+      "pack_code": "BASE",
+      "numeric_ids": "29"
+    },
+    {
+      "id": "sauna_steam",
+      "label": "Steam / Sauna Overheat",
+      "category": "hazard",
+      "pack_code": "GP02",
+      "numeric_ids": "11"
+    },
+    {
+      "id": "pufferfish",
+      "label": "Poor Quality Pufferfish Nigiri",
+      "category": "culinary",
+      "pack_code": "EP03",
+      "numeric_ids": "12"
+    },
+    {
+      "id": "sunlight",
+      "label": "Vampire Sunlight Exposure",
+      "category": "occult",
+      "pack_code": "GP04",
+      "numeric_ids": "13"
+    },
+    {
+      "id": "poison",
+      "label": "Jungle Poison",
+      "category": "adventure",
+      "pack_code": "GP06",
+      "numeric_ids": "14"
+    },
+    {
+      "id": "rabid_rodent",
+      "label": "Rabid Rodent Fever",
+      "category": "illness",
+      "pack_code": "SP14",
+      "numeric_ids": "15"
+    },
+    {
+      "id": "freezing",
+      "label": "Freezing to Death",
+      "category": "weather",
+      "pack_code": "EP05",
+      "numeric_ids": "16"
+    },
+    {
+      "id": "overheating",
+      "label": "Heatstroke / Overheating",
+      "category": "weather",
+      "pack_code": "EP05",
+      "numeric_ids": "17"
+    },
+    {
+      "id": "lightning",
+      "label": "Lightning Strike",
+      "category": "weather",
+      "pack_code": "EP05",
+      "numeric_ids": "18"
+    },
+    {
+      "id": "flower_death",
+      "label": "Death Flower Bouquet",
+      "category": "botanical",
+      "pack_code": "EP05",
+      "numeric_ids": "19"
+    },
+    {
+      "id": "mother_plant",
+      "label": "Devoured by Mother Plant",
+      "category": "story",
+      "pack_code": "GP07",
+      "numeric_ids": "20"
+    },
+    {
+      "id": "spellcaster_overload",
+      "label": "Spellcaster Charge Overload",
+      "category": "occult",
+      "pack_code": "GP08",
+      "numeric_ids": "21"
+    },
+    {
+      "id": "murphy_bed",
+      "label": "Crushed by Murphy Bed",
+      "category": "hazard",
+      "pack_code": "SP16",
+      "numeric_ids": "22"
+    },
+    {
+      "id": "flies",
+      "label": "Swarm of Flies",
+      "category": "eco",
+      "pack_code": "EP09",
+      "numeric_ids": "23"
+    },
+    {
+      "id": "beetle_juice",
+      "label": "Beetle Juice Overdose",
+      "category": "eco",
+      "pack_code": "EP09",
+      "numeric_ids": "24"
+    },
+    {
+      "id": "vending_machine",
+      "label": "Crushed by Vending Machine",
+      "category": "hazard",
+      "pack_code": "EP10",
+      "numeric_ids": "25"
+    },
+    {
+      "id": "falling",
+      "label": "Mountain Climb Fall",
+      "category": "hazard",
+      "pack_code": "EP10",
+      "numeric_ids": "26"
+    },
+    {
+      "id": "killer_rabbit",
+      "label": "Vicious Killer Rabbit",
+      "category": "rural",
+      "pack_code": "EP11",
+      "numeric_ids": "27"
+    },
+    {
+      "id": "killer_chicken",
+      "label": "Killer Chicken",
+      "category": "rural",
+      "pack_code": "EP11",
+      "numeric_ids": "28"
+    },
+    {
+      "id": "urban_myth",
+      "label": "Urban Myth Summoning",
+      "category": "teen",
+      "pack_code": "EP12",
+      "numeric_ids": "30"
+    },
+    {
+      "id": "stink_capsule",
+      "label": "Stink Bomb Mishap",
+      "category": "teen",
+      "pack_code": "EP12",
+      "numeric_ids": "31"
+    },
+    {
+      "id": "mold",
+      "label": "Toxic Mold",
+      "category": "residential",
+      "pack_code": "EP15",
+      "numeric_ids": "32"
+    },
+    {
+      "id": "heartbreak",
+      "label": "Broken Heart",
+      "category": "emotional",
+      "pack_code": "EP16",
+      "numeric_ids": "33"
+    },
+    {
+      "id": "murder_of_crows",
+      "label": "Murder of Crows",
+      "category": "macabre",
+      "pack_code": "EP17",
+      "numeric_ids": "34"
+    },
+    {
+      "id": "duel_fate",
+      "label": "Court Duel Casualty",
+      "category": "dynasty",
+      "pack_code": "EP21",
+      "numeric_ids": "35"
+    }
+  ]
+}

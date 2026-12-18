@@ -1,0 +1,78 @@
+id,label,category,pack_code,numeric_ids
+active,Active,emotional,BASE,27419
+cheerful,Cheerful,emotional,BASE,9322
+creative,Creative,emotional,BASE,16850
+genius,Genius,emotional,BASE,27917
+gloomy,Gloomy,emotional,BASE,9332
+goofball,Goofball,emotional,BASE,9337
+hot_headed,Hot-Headed,emotional,BASE,16845
+romantic,Romantic,emotional,BASE,27454
+self_assured,Self-Assured,emotional,BASE,16824
+erratic,Erratic,emotional,BASE,16848
+paranoid,Paranoid,emotional,GP07,
+high_maintenance,High Maintenance,emotional,GP02,
+macabre,Macabre,emotional,EP17,
+chased_by_death,Chased by Death,emotional,EP17,
+art_lover,Art Lover,hobby,BASE,27918
+bookworm,Bookworm,hobby,BASE,27916
+foodie,Foodie,hobby,BASE,27176
+geek,Geek,hobby,BASE,27915
+music_lover,Music Lover,hobby,BASE,9604
+perfectionist,Perfectionist,hobby,BASE,9617
+dance_machine,Dance Machine,hobby,EP02,
+maker,Maker,hobby,EP09,
+overachiever,Overachiever,hobby,EP12,
+idealistic,Idealistic,hobby,EP18,
+shady,Shady,hobby,EP18,
+ambitious,Ambitious,lifestyle,BASE,16823
+cat_lover,Cat Lover,lifestyle,EP04,
+childish,Childish,lifestyle,BASE,16830
+clumsy,Clumsy,lifestyle,BASE,16832
+dog_lover,Dog Lover,lifestyle,EP04,
+glutton,Glutton,lifestyle,BASE,16843
+kleptomaniac,Kleptomaniac,lifestyle,BASE,
+lazy,Lazy,lifestyle,BASE,9599
+loves_outdoors,Loves Outdoors,lifestyle,BASE,27914
+materialistic,Materialistic,lifestyle,BASE,27913
+neat,Neat,lifestyle,BASE,16858
+slob,Slob,lifestyle,BASE,16860
+snob,Snob,lifestyle,BASE,9620
+vegetarian,Vegetarian,lifestyle,EP03,
+child_of_the_islands,Child of the Islands,lifestyle,EP07,
+child_of_the_ocean,Child of the Ocean,lifestyle,EP07,
+freegan,Freegan,lifestyle,EP09,
+green_fiend,Green Fiend,lifestyle,EP09,
+recycle_disciple,Recycle Disciple,lifestyle,EP09,
+adventurous,Adventurous,lifestyle,EP10,
+animal_enthusiast,Animal Enthusiast,lifestyle,EP11,
+lactose_intolerant,Lactose Intolerant,lifestyle,EP11,
+horse_lover,Horse Lover,lifestyle,EP14,
+rancher,Rancher,lifestyle,EP14,
+generous,Generous,lifestyle,EP15,
+skeptical,Skeptical,lifestyle,EP17,
+plant_lover,Plant Lover,lifestyle,EP19,
+mystical,Mystical,lifestyle,EP19,
+competitive,Competitive,lifestyle,EP20,
+noble_bearing,Noble Bearing,lifestyle,EP21,
+bro,Bro,social,BASE,16826
+evil,Evil,social,BASE,16836
+family_oriented,Family-Oriented,social,BASE,16838
+good,Good,social,BASE,27915
+hates_children,Hates Children,social,BASE,16844
+insider,Insider,social,EP02,
+jealous,Jealous,social,BASE,
+loner,Loner,social,BASE,9602
+loyal,Loyal,social,BASE,
+mean,Mean,social,BASE,16857
+noncommittal,Noncommittal,social,BASE,16833
+outgoing,Outgoing,social,BASE,29571
+proper,Proper,social,EP10,
+self_absorbed,Self-Absorbed,social,EP06,
+socially_awkward,Socially Awkward,social,EP12,
+party_animal,Party Animal,social,EP12,
+cringe,Cringe,social,EP15,
+nosy,Nosy,social,EP15,
+wise,Wise,social,EP15,
+lovebug,Lovebug,social,EP16,
+romantically_reserved,Romantically Reserved,social,EP16,
+scheming,Scheming,social,EP21,

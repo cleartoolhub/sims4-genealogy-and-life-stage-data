@@ -1,0 +1,9 @@
+code,id,label,category,pack_code,numeric_ids
+0,baby,Newborn,early,BASE,1
+1,infant,Infant,early,BASE,128
+2,toddler,Toddler,early,BASE,2
+3,child,Child,youth,BASE,4
+4,teen,Teen,youth,BASE,8
+5,young_adult,Young Adult,adult,BASE,16
+6,adult,Adult,adult,BASE,32
+7,elder,Elder,senior,BASE,64

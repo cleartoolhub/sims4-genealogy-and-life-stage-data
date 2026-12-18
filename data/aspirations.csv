@@ -1,0 +1,48 @@
+id,label,category,pack_code
+bodybuilder,Bodybuilder,athletic,BASE
+painter_extraordinaire,Painter Extraordinaire,creativity,BASE
+bestselling_author,Bestselling Author,creativity,BASE
+musical_genius,Musical Genius,creativity,BASE
+public_enemy,Public Enemy,deviance,BASE
+chief_of_mischief,Chief of Mischief,deviance,BASE
+big_happy_family,Big Happy Family,family,BASE
+successful_lineage,Successful Lineage,family,BASE
+super_parent,Super Parent,family,GP05
+vampire_family,Vampire Family,family,GP04
+master_chef,Master Chef,food,BASE
+master_mixologist,Master Mixologist,food,BASE
+fabulously_wealthy,Fabulously Wealthy,fortune,BASE
+mansion_baron,Mansion Baron,fortune,BASE
+renaissance_scholar,Renaissance Polymath,knowledge,BASE
+nerd_brain,Nerd Brain,knowledge,BASE
+computer_whiz,Computer Whiz,knowledge,BASE
+spellcraft_sorcery,Spellcraft & Sorcery,knowledge,GP08
+academic,Academic,knowledge,EP08
+city_native,City Native,location,EP03
+strangerville_mystery,StrangerVille Mystery,location,GP07
+beach_life,Beach Life,location,EP07
+mt_komorebi_sightseer,Mt. Komorebi Sightseer,location,EP10
+tomarang_fountain,Fountain of Tomarang Knowledge,location,EP15
+serial_romantic,Serial Romantic,love,BASE
+soulmate,Soulmate,love,BASE
+romantic_explorer,Romantic Explorer,love,EP16
+freelance_botanist,Freelance Botanist,nature,BASE
+the_curator,The Curator,nature,BASE
+angling_ace,Angling Ace,nature,BASE
+country_caretaker,Country Caretaker,nature,EP11
+championship_rider,Championship Rider,nature,EP14
+joke_star,Joke Star,popularity,BASE
+party_animal_asp,Party Animal,popularity,BASE
+friend_of_the_world,Friend of the World,popularity,BASE
+leader_of_the_pack,Leader of the Pack,popularity,EP02
+world_famous_celebrity,World-Famous Celebrity,popularity,EP06
+master_actor,Master Actor,creativity,EP06
+eco_innovator,Eco Innovator,nature,EP09
+ghost_historian,Ghost Historian,knowledge,EP17
+master_mentor,Master Mentor,popularity,EP18
+esteemed_entrepreneur,Esteemed Entrepreneur,fortune,EP18
+nature_nomad,Nature Nomad,nature,EP19
+fairy_stories,Fairy Stories,occult,EP19
+thrill_seeker,Outdoor Adventurer,athletic,EP20
+sovereign_legacy,Sovereign Dynasty,dynasty,EP21
+court_intrigue,Court Strategist,dynasty,EP21

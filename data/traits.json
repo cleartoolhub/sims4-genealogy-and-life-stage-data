@@ -1,0 +1,547 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18",
+  "source_url": "https://tree.cleartoolhub.com",
+  "recordCount": 77,
+  "records": [
+    {
+      "id": "active",
+      "label": "Active",
+      "category": "emotional",
+      "pack_code": "BASE",
+      "numeric_ids": "27419"
+    },
+    {
+      "id": "cheerful",
+      "label": "Cheerful",
+      "category": "emotional",
+      "pack_code": "BASE",
+      "numeric_ids": "9322"
+    },
+    {
+      "id": "creative",
+      "label": "Creative",
+      "category": "emotional",
+      "pack_code": "BASE",
+      "numeric_ids": "16850"
+    },
+    {
+      "id": "genius",
+      "label": "Genius",
+      "category": "emotional",
+      "pack_code": "BASE",
+      "numeric_ids": "27917"
+    },
+    {
+      "id": "gloomy",
+      "label": "Gloomy",
+      "category": "emotional",
+      "pack_code": "BASE",
+      "numeric_ids": "9332"
+    },
+    {
+      "id": "goofball",
+      "label": "Goofball",
+      "category": "emotional",
+      "pack_code": "BASE",
+      "numeric_ids": "9337"
+    },
+    {
+      "id": "hot_headed",
+      "label": "Hot-Headed",
+      "category": "emotional",
+      "pack_code": "BASE",
+      "numeric_ids": "16845"
+    },
+    {
+      "id": "romantic",
+      "label": "Romantic",
+      "category": "emotional",
+      "pack_code": "BASE",
+      "numeric_ids": "27454"
+    },
+    {
+      "id": "self_assured",
+      "label": "Self-Assured",
+      "category": "emotional",
+      "pack_code": "BASE",
+      "numeric_ids": "16824"
+    },
+    {
+      "id": "erratic",
+      "label": "Erratic",
+      "category": "emotional",
+      "pack_code": "BASE",
+      "numeric_ids": "16848"
+    },
+    {
+      "id": "paranoid",
+      "label": "Paranoid",
+      "category": "emotional",
+      "pack_code": "GP07",
+      "numeric_ids": ""
+    },
+    {
+      "id": "high_maintenance",
+      "label": "High Maintenance",
+      "category": "emotional",
+      "pack_code": "GP02",
+      "numeric_ids": ""
+    },
+    {
+      "id": "macabre",
+      "label": "Macabre",
+      "category": "emotional",
+      "pack_code": "EP17",
+      "numeric_ids": ""
+    },
+    {
+      "id": "chased_by_death",
+      "label": "Chased by Death",
+      "category": "emotional",
+      "pack_code": "EP17",
+      "numeric_ids": ""
+    },
+    {
+      "id": "art_lover",
+      "label": "Art Lover",
+      "category": "hobby",
+      "pack_code": "BASE",
+      "numeric_ids": "27918"
+    },
+    {
+      "id": "bookworm",
+      "label": "Bookworm",
+      "category": "hobby",
+      "pack_code": "BASE",
+      "numeric_ids": "27916"
+    },
+    {
+      "id": "foodie",
+      "label": "Foodie",
+      "category": "hobby",
+      "pack_code": "BASE",
+      "numeric_ids": "27176"
+    },
+    {
+      "id": "geek",
+      "label": "Geek",
+      "category": "hobby",
+      "pack_code": "BASE",
+      "numeric_ids": "27915"
+    },
+    {
+      "id": "music_lover",
+      "label": "Music Lover",
+      "category": "hobby",
+      "pack_code": "BASE",
+      "numeric_ids": "9604"
+    },
+    {
+      "id": "perfectionist",
+      "label": "Perfectionist",
+      "category": "hobby",
+      "pack_code": "BASE",
+      "numeric_ids": "9617"
+    },
+    {
+      "id": "dance_machine",
+      "label": "Dance Machine",
+      "category": "hobby",
+      "pack_code": "EP02",
+      "numeric_ids": ""
+    },
+    {
+      "id": "maker",
+      "label": "Maker",
+      "category": "hobby",
+      "pack_code": "EP09",
+      "numeric_ids": ""
+    },
+    {
+      "id": "overachiever",
+      "label": "Overachiever",
+      "category": "hobby",
+      "pack_code": "EP12",
+      "numeric_ids": ""
+    },
+    {
+      "id": "idealistic",
+      "label": "Idealistic",
+      "category": "hobby",
+      "pack_code": "EP18",
+      "numeric_ids": ""
+    },
+    {
+      "id": "shady",
+      "label": "Shady",
+      "category": "hobby",
+      "pack_code": "EP18",
+      "numeric_ids": ""
+    },
+    {
+      "id": "ambitious",
+      "label": "Ambitious",
+      "category": "lifestyle",
+      "pack_code": "BASE",
+      "numeric_ids": "16823"
+    },
+    {
+      "id": "cat_lover",
+      "label": "Cat Lover",
+      "category": "lifestyle",
+      "pack_code": "EP04",
+      "numeric_ids": ""
+    },
+    {
+      "id": "childish",
+      "label": "Childish",
+      "category": "lifestyle",
+      "pack_code": "BASE",
+      "numeric_ids": "16830"
+    },
+    {
+      "id": "clumsy",
+      "label": "Clumsy",
+      "category": "lifestyle",
+      "pack_code": "BASE",
+      "numeric_ids": "16832"
+    },
+    {
+      "id": "dog_lover",
+      "label": "Dog Lover",
+      "category": "lifestyle",
+      "pack_code": "EP04",
+      "numeric_ids": ""
+    },
+    {
+      "id": "glutton",
+      "label": "Glutton",
+      "category": "lifestyle",
+      "pack_code": "BASE",
+      "numeric_ids": "16843"
+    },
+    {
+      "id": "kleptomaniac",
+      "label": "Kleptomaniac",
+      "category": "lifestyle",
+      "pack_code": "BASE",
+      "numeric_ids": ""
+    },
+    {
+      "id": "lazy",
+      "label": "Lazy",
+      "category": "lifestyle",
+      "pack_code": "BASE",
+      "numeric_ids": "9599"
+    },
+    {
+      "id": "loves_outdoors",
+      "label": "Loves Outdoors",
+      "category": "lifestyle",
+      "pack_code": "BASE",
+      "numeric_ids": "27914"
+    },
+    {
+      "id": "materialistic",
+      "label": "Materialistic",
+      "category": "lifestyle",
+      "pack_code": "BASE",
+      "numeric_ids": "27913"
+    },
+    {
+      "id": "neat",
+      "label": "Neat",
+      "category": "lifestyle",
+      "pack_code": "BASE",
+      "numeric_ids": "16858"
+    },
+    {
+      "id": "slob",
+      "label": "Slob",
+      "category": "lifestyle",
+      "pack_code": "BASE",
+      "numeric_ids": "16860"
+    },
+    {
+      "id": "snob",
+      "label": "Snob",
+      "category": "lifestyle",
+      "pack_code": "BASE",
+      "numeric_ids": "9620"
+    },
+    {
+      "id": "vegetarian",
+      "label": "Vegetarian",
+      "category": "lifestyle",
+      "pack_code": "EP03",
+      "numeric_ids": ""
+    },
+    {
+      "id": "child_of_the_islands",
+      "label": "Child of the Islands",
+      "category": "lifestyle",
+      "pack_code": "EP07",
+      "numeric_ids": ""
+    },
+    {
+      "id": "child_of_the_ocean",
+      "label": "Child of the Ocean",
+      "category": "lifestyle",
+      "pack_code": "EP07",
+      "numeric_ids": ""
+    },
+    {
+      "id": "freegan",
+      "label": "Freegan",
+      "category": "lifestyle",
+      "pack_code": "EP09",
+      "numeric_ids": ""
+    },
+    {
+      "id": "green_fiend",
+      "label": "Green Fiend",
+      "category": "lifestyle",
+      "pack_code": "EP09",
+      "numeric_ids": ""
+    },
+    {
+      "id": "recycle_disciple",
+      "label": "Recycle Disciple",
+      "category": "lifestyle",
+      "pack_code": "EP09",
+      "numeric_ids": ""
+    },
+    {
+      "id": "adventurous",
+      "label": "Adventurous",
+      "category": "lifestyle",
+      "pack_code": "EP10",
+      "numeric_ids": ""
+    },
+    {
+      "id": "animal_enthusiast",
+      "label": "Animal Enthusiast",
+      "category": "lifestyle",
+      "pack_code": "EP11",
+      "numeric_ids": ""
+    },
+    {
+      "id": "lactose_intolerant",
+      "label": "Lactose Intolerant",
+      "category": "lifestyle",
+      "pack_code": "EP11",
+      "numeric_ids": ""
+    },
+    {
+      "id": "horse_lover",
+      "label": "Horse Lover",
+      "category": "lifestyle",
+      "pack_code": "EP14",
+      "numeric_ids": ""
+    },
+    {
+      "id": "rancher",
+      "label": "Rancher",
+      "category": "lifestyle",
+      "pack_code": "EP14",
+      "numeric_ids": ""
+    },
+    {
+      "id": "generous",
+      "label": "Generous",
+      "category": "lifestyle",
+      "pack_code": "EP15",
+      "numeric_ids": ""
+    },
+    {
+      "id": "skeptical",
+      "label": "Skeptical",
+      "category": "lifestyle",
+      "pack_code": "EP17",
+      "numeric_ids": ""
+    },
+    {
+      "id": "plant_lover",
+      "label": "Plant Lover",
+      "category": "lifestyle",
+      "pack_code": "EP19",
+      "numeric_ids": ""
+    },
+    {
+      "id": "mystical",
+      "label": "Mystical",
+      "category": "lifestyle",
+      "pack_code": "EP19",
+      "numeric_ids": ""
+    },
+    {
+      "id": "competitive",
+      "label": "Competitive",
+      "category": "lifestyle",
+      "pack_code": "EP20",
+      "numeric_ids": ""
+    },
+    {
+      "id": "noble_bearing",
+      "label": "Noble Bearing",
+      "category": "lifestyle",
+      "pack_code": "EP21",
+      "numeric_ids": ""
+    },
+    {
+      "id": "bro",
+      "label": "Bro",
+      "category": "social",
+      "pack_code": "BASE",
+      "numeric_ids": "16826"
+    },
+    {
+      "id": "evil",
+      "label": "Evil",
+      "category": "social",
+      "pack_code": "BASE",
+      "numeric_ids": "16836"
+    },
+    {
+      "id": "family_oriented",
+      "label": "Family-Oriented",
+      "category": "social",
+      "pack_code": "BASE",
+      "numeric_ids": "16838"
+    },
+    {
+      "id": "good",
+      "label": "Good",
+      "category": "social",
+      "pack_code": "BASE",
+      "numeric_ids": "27915"
+    },
+    {
+      "id": "hates_children",
+      "label": "Hates Children",
+      "category": "social",
+      "pack_code": "BASE",
+      "numeric_ids": "16844"
+    },
+    {
+      "id": "insider",
+      "label": "Insider",
+      "category": "social",
+      "pack_code": "EP02",
+      "numeric_ids": ""
+    },
+    {
+      "id": "jealous",
+      "label": "Jealous",
+      "category": "social",
+      "pack_code": "BASE",
+      "numeric_ids": ""
+    },
+    {
+      "id": "loner",
+      "label": "Loner",
+      "category": "social",
+      "pack_code": "BASE",
+      "numeric_ids": "9602"
+    },
+    {
+      "id": "loyal",
+      "label": "Loyal",
+      "category": "social",
+      "pack_code": "BASE",
+      "numeric_ids": ""
+    },
+    {
+      "id": "mean",
+      "label": "Mean",
+      "category": "social",
+      "pack_code": "BASE",
+      "numeric_ids": "16857"
+    },
+    {
+      "id": "noncommittal",
+      "label": "Noncommittal",
+      "category": "social",
+      "pack_code": "BASE",
+      "numeric_ids": "16833"
+    },
+    {
+      "id": "outgoing",
+      "label": "Outgoing",
+      "category": "social",
+      "pack_code": "BASE",
+      "numeric_ids": "29571"
+    },
+    {
+      "id": "proper",
+      "label": "Proper",
+      "category": "social",
+      "pack_code": "EP10",
+      "numeric_ids": ""
+    },
+    {
+      "id": "self_absorbed",
+      "label": "Self-Absorbed",
+      "category": "social",
+      "pack_code": "EP06",
+      "numeric_ids": ""
+    },
+    {
+      "id": "socially_awkward",
+      "label": "Socially Awkward",
+      "category": "social",
+      "pack_code": "EP12",
+      "numeric_ids": ""
+    },
+    {
+      "id": "party_animal",
+      "label": "Party Animal",
+      "category": "social",
+      "pack_code": "EP12",
+      "numeric_ids": ""
+    },
+    {
+      "id": "cringe",
+      "label": "Cringe",
+      "category": "social",
+      "pack_code": "EP15",
+      "numeric_ids": ""
+    },
+    {
+      "id": "nosy",
+      "label": "Nosy",
+      "category": "social",
+      "pack_code": "EP15",
+      "numeric_ids": ""
+    },
+    {
+      "id": "wise",
+      "label": "Wise",
+      "category": "social",
+      "pack_code": "EP15",
+      "numeric_ids": ""
+    },
+    {
+      "id": "lovebug",
+      "label": "Lovebug",
+      "category": "social",
+      "pack_code": "EP16",
+      "numeric_ids": ""
+    },
+    {
+      "id": "romantically_reserved",
+      "label": "Romantically Reserved",
+      "category": "social",
+      "pack_code": "EP16",
+      "numeric_ids": ""
+    },
+    {
+      "id": "scheming",
+      "label": "Scheming",
+      "category": "social",
+      "pack_code": "EP21",
+      "numeric_ids": ""
+    }
+  ]
+}

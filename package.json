@@ -1,0 +1,12 @@
+{
+  "name": "@cleartoolhub/sims4-genealogy-and-life-stage-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Structured life-sim genealogy metadata: 77 traits, 47 aspirations, 27 worlds, 45 legacy challenges & 65 households (JSON + CSV).",
+  "homepage": "https://tree.cleartoolhub.com",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "test": "node scripts/validate.mjs"
+  }
+}

@@ -1,0 +1,36 @@
+id,label,category,pack_code,numeric_ids
+old_age,Old Age,natural,BASE,1
+fire,Fire,hazard,BASE,2
+electrocution,Electrocution,hazard,BASE,3
+drowning,Drowning,hazard,BASE,4
+starvation,Starvation,needs,BASE,5
+cowplant,Eaten by Cowplant,botanical,BASE,6
+cardiac_explosion,Cardiac Explosion (Anger),emotional,BASE,7
+hysteria,Laughter / Hysteria,emotional,BASE,8
+mortification,Embarrassment / Mortification,emotional,BASE,9
+overexertion,Overexertion,elder,BASE,10
+meteorite,Meteorite Strike,hazard,BASE,29
+sauna_steam,Steam / Sauna Overheat,hazard,GP02,11
+pufferfish,Poor Quality Pufferfish Nigiri,culinary,EP03,12
+sunlight,Vampire Sunlight Exposure,occult,GP04,13
+poison,Jungle Poison,adventure,GP06,14
+rabid_rodent,Rabid Rodent Fever,illness,SP14,15
+freezing,Freezing to Death,weather,EP05,16
+overheating,Heatstroke / Overheating,weather,EP05,17
+lightning,Lightning Strike,weather,EP05,18
+flower_death,Death Flower Bouquet,botanical,EP05,19
+mother_plant,Devoured by Mother Plant,story,GP07,20
+spellcaster_overload,Spellcaster Charge Overload,occult,GP08,21
+murphy_bed,Crushed by Murphy Bed,hazard,SP16,22
+flies,Swarm of Flies,eco,EP09,23
+beetle_juice,Beetle Juice Overdose,eco,EP09,24
+vending_machine,Crushed by Vending Machine,hazard,EP10,25
+falling,Mountain Climb Fall,hazard,EP10,26
+killer_rabbit,Vicious Killer Rabbit,rural,EP11,27
+killer_chicken,Killer Chicken,rural,EP11,28
+urban_myth,Urban Myth Summoning,teen,EP12,30
+stink_capsule,Stink Bomb Mishap,teen,EP12,31
+mold,Toxic Mold,residential,EP15,32
+heartbreak,Broken Heart,emotional,EP16,33
+murder_of_crows,Murder of Crows,macabre,EP17,34
+duel_fate,Court Duel Casualty,dynasty,EP21,35

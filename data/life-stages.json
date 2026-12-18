@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18",
+  "source_url": "https://tree.cleartoolhub.com",
+  "recordCount": 8,
+  "records": [
+    {
+      "code": "0",
+      "id": "baby",
+      "label": "Newborn",
+      "category": "early",
+      "pack_code": "BASE",
+      "numeric_ids": "1"
+    },
+    {
+      "code": "1",
+      "id": "infant",
+      "label": "Infant",
+      "category": "early",
+      "pack_code": "BASE",
+      "numeric_ids": "128"
+    },
+    {
+      "code": "2",
+      "id": "toddler",
+      "label": "Toddler",
+      "category": "early",
+      "pack_code": "BASE",
+      "numeric_ids": "2"
+    },
+    {
+      "code": "3",
+      "id": "child",
+      "label": "Child",
+      "category": "youth",
+      "pack_code": "BASE",
+      "numeric_ids": "4"
+    },
+    {
+      "code": "4",
+      "id": "teen",
+      "label": "Teen",
+      "category": "youth",
+      "pack_code": "BASE",
+      "numeric_ids": "8"
+    },
+    {
+      "code": "5",
+      "id": "young_adult",
+      "label": "Young Adult",
+      "category": "adult",
+      "pack_code": "BASE",
+      "numeric_ids": "16"
+    },
+    {
+      "code": "6",
+      "id": "adult",
+      "label": "Adult",
+      "category": "adult",
+      "pack_code": "BASE",
+      "numeric_ids": "32"
+    },
+    {
+      "code": "7",
+      "id": "elder",
+      "label": "Elder",
+      "category": "senior",
+      "pack_code": "BASE",
+      "numeric_ids": "64"
+    }
+  ]
+}
