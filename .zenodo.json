@@ -1,0 +1,40 @@
+{
+  "title": "Life-Sim Genealogy, Trait, Aspiration, World & Legacy Challenge Metadata",
+  "upload_type": "dataset",
+  "description": "Structured life-sim genealogy metadata: 77 traits, 47 aspirations, 35 deaths, 27 worlds, 45 challenges & 65 households (JSON + CSV).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "ClearToolHub Maintainers",
+      "affiliation": "ClearToolHub"
+    }
+  ],
+  "keywords": [
+    "genealogy",
+    "family-tree",
+    "gedcom",
+    "reference-data",
+    "open-data",
+    "dataset"
+  ],
+  "communities": [
+    {
+      "identifier": "cleartoolhub"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://tree.cleartoolhub.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://cleartoolhub.com",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}
